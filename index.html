@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anchorage Zumba Instructors - Complete Comparison Guide</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1><i class="fas fa-music"></i> Anchorage Zumba Instructors</h1>
+            <p>Your complete guide to the best Zumba instructors in Anchorage, Alaska</p>
+        </div>
+    </header>
+
+    <nav class="nav">
+        <div class="container">
+            <ul>
+                <li><a href="#overview">Overview</a></li>
+                <li><a href="#instructors">Instructors</a></li>
+                <li><a href="#comparison">Compare</a></li>
+                <li><a href="#locations">Locations</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="main">
+        <section id="overview" class="overview">
+            <div class="container">
+                <h2>Anchorage Zumba Scene Overview</h2>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <i class="fas fa-users"></i>
+                        <h3>15+</h3>
+                        <p>Licensed Instructors</p>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h3>8+</h3>
+                        <p>Locations</p>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-star"></i>
+                        <h3>4.8</h3>
+                        <p>Average Rating</p>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-clock"></i>
+                        <h3>50+</h3>
+                        <p>Classes per Week</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="instructors" class="instructors">
+            <div class="container">
+                <h2>Meet Your Instructors</h2>
+                <div class="filter-bar">
+                    <input type="text" id="searchInput" placeholder="Search instructors...">
+                    <select id="locationFilter">
+                        <option value="">All Locations</option>
+                        <option value="ymca">YMCA of Alaska</option>
+                        <option value="alaska-club">The Alaska Club</option>
+                        <option value="alaska-fitness">Alaska Fitness</option>
+                        <option value="other">Other Locations</option>
+                    </select>
+                    <select id="ratingFilter">
+                        <option value="">All Ratings</option>
+                        <option value="5">5 Stars</option>
+                        <option value="4">4+ Stars</option>
+                        <option value="3">3+ Stars</option>
+                    </select>
+                </div>
+
+                <div class="instructors-grid" id="instructorsGrid">
+                    <!-- Instructor cards will be populated by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <section id="comparison" class="comparison">
+            <div class="container">
+                <h2>Quick Comparison Table</h2>
+                <div class="table-container">
+                    <table class="comparison-table">
+                        <thead>
+                            <tr>
+                                <th>Instructor</th>
+                                <th>Rating</th>
+                                <th>Experience</th>
+                                <th>Primary Location</th>
+                                <th>Specialties</th>
+                                <th>Price Range</th>
+                            </tr>
+                        </thead>
+                        <tbody id="comparisonTableBody">
+                            <!-- Table rows will be populated by JavaScript -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section id="locations" class="locations">
+            <div class="container">
+                <h2>Class Locations</h2>
+                <div class="locations-grid">
+                    <div class="location-card">
+                        <h3><i class="fas fa-swimming-pool"></i> YMCA of Alaska</h3>
+                        <p><strong>Address:</strong> 5353 Lake Otis Pkwy, Anchorage, AK 99507</p>
+                        <p><strong>Instructors:</strong> Nami Williams, Anna Hudson</p>
+                        <p><strong>Classes:</strong> Zumba, Zumba Gold</p>
+                        <div class="location-features">
+                            <span class="feature">Pool Access</span>
+                            <span class="feature">Membership Required</span>
+                        </div>
+                    </div>
+
+                    <div class="location-card">
+                        <h3><i class="fas fa-dumbbell"></i> The Alaska Club</h3>
+                        <p><strong>Multiple Locations:</strong> South, East, Eagle River</p>
+                        <p><strong>Instructors:</strong> Angela Manderfeld, Misha Carlina, Suzy Spackman, Michelle Bautista, Dairoyi Mena</p>
+                        <p><strong>Classes:</strong> Zumba, Zumba Step, Various Intensities</p>
+                        <div class="location-features">
+                            <span class="feature">Multiple Locations</span>
+                            <span class="feature">Full Gym Access</span>
+                        </div>
+                    </div>
+
+                    <div class="location-card">
+                        <h3><i class="fas fa-heart"></i> Alaska Fitness</h3>
+                        <p><strong>Address:</strong> 2700 A St, Anchorage, AK 99503</p>
+                        <p><strong>Instructors:</strong> Jocelyn Tomas</p>
+                        <p><strong>Classes:</strong> Zumba Fitness</p>
+                        <div class="location-features">
+                            <span class="feature">Central Location</span>
+                            <span class="feature">Flexible Pricing</span>
+                        </div>
+                    </div>
+
+                    <div class="location-card">
+                        <h3><i class="fas fa-home"></i> Private & Community</h3>
+                        <p><strong>Various Locations:</strong> Eagle River, Community Centers</p>
+                        <p><strong>Instructors:</strong> Elly Frey, Peg Walsh Bernert</p>
+                        <p><strong>Classes:</strong> Zumba, Zumba Toning, Kids Zumba</p>
+                        <div class="location-features">
+                            <span class="feature">Affordable</span>
+                            <span class="feature">Community Focus</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Anchorage Zumba Guide. Information compiled from official Zumba.com listings and public sources.</p>
+            <p>Last updated: August 2025</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
